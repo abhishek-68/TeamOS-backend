@@ -10,4 +10,5 @@ public class TeamOsApplication {
 		SpringApplication.run(TeamOsApplication.class, args);
 	}
 
+
 }
